@@ -1,0 +1,17 @@
+[
+  {
+    "file": "game:blocktypes/stone/plaster-plain",
+    "op": "addmerge",
+    "path": "/attributes",
+    "value": 
+    {
+      attributes: {
+        "handbook": {
+          "extraSections": [
+            { "text": "block-handbooktext-plaster-plain" }
+          ]
+        }
+      }
+    }
+  }
+]

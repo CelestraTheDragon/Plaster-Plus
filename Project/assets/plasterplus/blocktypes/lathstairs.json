@@ -1,0 +1,75 @@
+{
+code: "lathstairs",
+	class: "LathBlock",
+	shape: { base: "block/lathstairshape" },
+	behaviors: 
+	[
+		{ "name": "HorizontalOrientable" }
+	],
+	variantgroups: 
+	[
+		{ code:"side", loadFromProperties: "abstract/horizontalorientation" },
+	],
+	attributes: {
+		"particleCollBoxHeight": 1,
+		"plasterUpgradeAmount": 2,
+		"handbook": {
+			"extraSections": [
+				{
+					"title": "plasterplus:block-handbooktitle-lathstairs",
+					"text": "plasterplus:block-handbooktext-lathstairs"
+				}
+			]
+		}
+	},
+	creativeinventory: { "general": ["*-north"], "construction": ["*-north"] },
+
+
+	shapeByType: 
+	{
+		"*-north": { base: "block/lathstairshape", rotateY:0 },
+		"*-east": { base: "block/lathstairshape", rotateY:270 },
+		"*-south": { base: "block/lathstairshape", rotateY:180 },
+		"*-west": { base: "block/lathstairshape", rotateY:90 },
+	},
+
+
+	collisionSelectionBoxesByType: 
+	{ 
+		"*": [
+			{ x1: 0, y1: 0, z1: 0, x2: 1, y2: 0.5, z2: 1 },
+			{ 
+				x1: 0, y1: 0.5, z1: 0.5, x2: 1, y2: 1, z2: 1, 
+				rotateYByType: {
+					"*-north": 180,
+					"*-east": 90,
+					"*-south": 0,
+					"*-west": 270,
+				}
+			}
+		],
+	},
+
+	blockmaterial: "Wood",
+	sidesolid: {all: false},
+	sideopaque: { all: false },
+	
+	resistance: 3,
+	lightAbsorption: 0,
+	materialDensity: 600,
+
+	heldTpIdleAnimation: "holdbothhandslarge", heldRightReadyAnimation: "heldblockready", heldTpUseAnimation: "twohandplaceblock",
+	tpHandTransform: {
+		translation: { x: -1.23, y: -0.91, z: -0.8 },
+		rotation: { x: -2, y: 25, z: -78 },
+		scale: 0.4
+	},
+
+	sounds: 
+	{
+		"place": "game:block/planks",
+		"hit": "game:block/planks",
+		"break": "game:block/planks",
+		"walk": "game:walk/wood",
+	}
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "ingredientPattern": "AB",
+    "ingredients": 
+    {
+      "A": { "type": "item", "code": "game:quicklime"},
+      "B": { type: "block", code: "game:sand-*"}
+    },
+    "width": 2,
+    "height": 1,
+    "shapeless": true,
+    "output": 
+    {
+      "type": "item",
+      "code": "plasterpowder",
+      "quantity": 4
+    }
+  }
+]

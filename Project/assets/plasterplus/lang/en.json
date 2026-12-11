@@ -1,0 +1,28 @@
+{
+	"blockhelp-plasterform-addwetplaster": "Add Wet Plaster",
+
+	"item-wetplaster": "Wet plaster",
+	"item-plasterpowder": "Plaster Powder",
+
+	"block-lath-*": "Lath",
+	"block-lathslab-*": "Lath slab",
+	"block-lathstairs-*": "Lath stairs",
+	"block-plasterslab-*": "Plaster slab",
+	"block-plasterstairs-*": "Plaster stairs",
+
+	"block-halflathbrick-four-running-clink": "Lath attached large clinker bricks (running bond)",
+	"block-halfplasterbrick-four-running-clink": "Large clinker bricks with plaster (running bond)",
+
+	"game:block-handbooktext-plaster-plain": "Plaster is made by applying <a href=\"handbook://item-plasterplus:wetplaster\">wet plaster</a> to a placed <a href=\"handbook://block-plasterplus:lath-north\">lath</a> block  ",
+	"plasterplus:block-handbooktitle-plasterslab": "Obtaining",
+	"plasterplus:block-handbooktext-plasterslab": "Plaster Slab is made by applying <a href=\"handbook://item-plasterplus:wetplaster\">wet plaster</a> to a placed <a href=\"handbook://block-plasterplus:lathslab-north\">lath slab</a> block  ",
+	"plasterplus:block-handbooktitle-plasterstairs": "Obtaining",
+	"plasterplus:block-handbooktext-plasterstairs": "Plaster Stairs is made by applying <a href=\"handbook://item-plasterplus:wetplaster\">wet plaster</a> to a placed <a href=\"handbook://block-plasterplus:lathstairs-north\">lath stairs</a> block  ",
+
+	"plasterplus:block-handbooktitle-lath": "Uses",
+	"plasterplus:block-handbooktext-lath": "Lath is used by applying using two pieces of <a href=\"handbook://item-plasterplus:wetplaster\">wet plaster</a> onto a placed lath to obtain a <a href=\"handbook://block-plaster-plain\">plaster</a> block  ",
+	"plasterplus:block-handbooktitle-lathslab": "Uses",
+	"plasterplus:block-handbooktext-lathslab": "Lath is used by applying <a href=\"handbook://item-plasterplus:wetplaster\">wet plaster</a> onto a placed lath slab to obtain a <a href=\"handbook://block-plasterplus:plasterslab-down-free\">plaster slab</a> block  ",
+	"plasterplus:block-handbooktitle-lathstairs": "Uses",
+	"plasterplus:block-handbooktext-lathstairs": "Lath is used by applying <a href=\"handbook://item-plasterplus:wetplaster\">wet plaster</a> onto a placed lath stairs to obtain <a href=\"handbook://block-plasterplus:plasterstairs-up-north-free\">plaster stairs</a> block  ",
+}

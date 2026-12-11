@@ -1,0 +1,19 @@
+[
+	{
+		ingredientPattern: "SL",
+		ingredients: 
+		{
+			"S": { type: "item", tags: ["tool-saw"], isTool: true  },
+			"L": { type: "block", code: "lath-*" }
+		},
+		width: 2,
+		height: 1,
+		shapeless: true,
+		output: 
+		{ 
+			type: "block", 
+			code: "lathslab-north", 
+			quantity: 2  
+		}
+	}
+]

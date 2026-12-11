@@ -1,0 +1,17 @@
+[
+  {
+    "ingredientPattern": "C_,BC,AC",
+    "ingredients": 
+    {
+      "C": {"type": "item", "code": "game:plank-*"},
+      "B": {"type": "block", "code": "game:supportbeam-*"},
+      "A": {"type": "block","code": "lathslab-*" }
+    },
+    "width": 2,
+    "height": 3,
+    "output": {
+      "type": "block",
+      "code": "lathstairs-north"
+    }
+  }
+]

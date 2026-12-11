@@ -1,0 +1,18 @@
+[
+  {
+    "ingredientPattern": "AAA,BAB,AAA",
+    "ingredients": 
+    {
+      "A": { "type": "item", "code": "game:plank-*"},
+      "B": { "type": "block", "code": "game:supportbeam-*"}
+    },
+    "width": 3,
+    "height": 3,
+    "output": 
+    {
+      "type": "block",
+      "code": "lath-north",
+      "quantity": 4
+    }
+  }
+]

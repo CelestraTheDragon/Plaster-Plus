@@ -1,0 +1,8 @@
+[
+  {
+    "file": "game:recipes/grid/plaster/plain",
+    "op": "add",
+    "path": "/enabled",
+    "value": false
+  }
+]
